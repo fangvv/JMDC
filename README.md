@@ -112,6 +112,7 @@ If you find JMDC useful or relevant to your project and research, please kindly 
   volume={173},
   pages={83--93},
   year={2023},
+  doi={10.1016/j.jpdc.2022.11.008},
   publisher={Elsevier}
 }
 ```
